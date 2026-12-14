@@ -53,7 +53,7 @@ Requires macOS 14 (Sonoma) or newer on an Apple Silicon Mac (M1 or later).
 
 ### Install
 
-1. Download [`DeepSeek-Price-Clock-macOS.zip`](https://github.com/deepakness/deepseek-price-clock/releases/download/macos-v1.0.0/DeepSeek-Price-Clock-macOS.zip) from the [macOS release](https://github.com/deepakness/deepseek-price-clock/releases/tag/macos-v1.0.0) and double-click it to unzip.
+1. Download [`DeepSeek-Price-Clock-macOS.zip`](https://github.com/deepakness/deepseek-price-clock/releases/download/macos-v1.0.1/DeepSeek-Price-Clock-macOS.zip) from the [macOS release](https://github.com/deepakness/deepseek-price-clock/releases/tag/macos-v1.0.1) and double-click it to unzip.
 2. Drag **DeepSeek Price Clock.app** into your **Applications** folder.
 3. Open it. macOS will block it the first time, because the app is not signed or notarized with Apple (that costs a paid developer account). To allow it, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the DeepSeek Price Clock message. Or run this once in Terminal:
 
