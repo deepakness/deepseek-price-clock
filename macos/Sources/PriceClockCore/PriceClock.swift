@@ -50,8 +50,15 @@ public enum PriceClock {
   /// Chinese public holidays from the State Council's yearly arrangement, as
   /// Beijing date keys. DeepSeek bills them off-peak all day.
   public static let cnHolidays: [(from: String, to: String)] = [
-    ("2026-09-25", "2026-09-27"), // Mid-Autumn
-    ("2026-10-01", "2026-10-07"), // National Day
+    ("2026-09-25", "2026-09-27"), // Mid-Autumn 2026
+    ("2026-10-01", "2026-10-07"), // National Day 2026
+    ("2027-01-01", "2027-01-03"), // New Year's Day 2027
+    ("2027-02-05", "2027-02-13"), // Spring Festival 2027
+    ("2027-04-03", "2027-04-05"), // Qingming 2027
+    ("2027-05-01", "2027-05-05"), // Labor Day 2027
+    ("2027-06-09", "2027-06-09"), // Dragon Boat 2027
+    ("2027-09-15", "2027-09-15"), // Mid-Autumn 2027
+    ("2027-10-01", "2027-10-07"), // National Day 2027
   ]
 
   static let beijingOffset: TimeInterval = 8 * 3600

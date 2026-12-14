@@ -13,8 +13,15 @@ const WEEKEND_RULE_START = Date.UTC(2026, 7, 22, 16);
 // Beijing dates. DeepSeek bills them off-peak all day. Add the next year's
 // dates once announced (usually November).
 const CN_HOLIDAYS = [
-  ["2026-09-25", "2026-09-27"], // Mid-Autumn
-  ["2026-10-01", "2026-10-07"], // National Day
+  ["2026-09-25", "2026-09-27"], // Mid-Autumn 2026
+  ["2026-10-01", "2026-10-07"], // National Day 2026
+  ["2027-01-01", "2027-01-03"], // New Year's Day 2027
+  ["2027-02-05", "2027-02-13"], // Spring Festival 2027
+  ["2027-04-03", "2027-04-05"], // Qingming 2027
+  ["2027-05-01", "2027-05-05"], // Labor Day 2027
+  ["2027-06-09", "2027-06-09"], // Dragon Boat 2027
+  ["2027-09-15", "2027-09-15"], // Mid-Autumn 2027
+  ["2027-10-01", "2027-10-07"], // National Day 2027
 ];
 
 function isBeijingWeekend(date) {
